@@ -6,6 +6,12 @@ The tracking model runs locally on NVIDIA CUDA or CPU. AMD and Intel
 graphics do not accelerate this model. Resolve itself still has its own
 graphics requirements.
 
+## Guides and development benchmarks
+
+- [Model selection and switching](docs/MODEL_GUIDE.md) (public vs preview setup)
+- [SAM2.1 Normal / Ultra Fast benchmark](docs/BENCHMARKS.md)
+- [Native Smart Brush and binary mattes](docs/SMART_BRUSH.md) (development preview)
+
 ## Build the Windows x64 setup
 
 Use an x64 Visual Studio Native Tools command prompt with the C++ and Windows SDK tools installed.
